@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irshad's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+<!-- email start -->
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "_Xqqh0CcdQc2HEKxs",
+      });
+   })();
+</script>
+
+<!-- email end -->
+</head>
+
+<body>
+    <!-- Nav bar start -->
+    <div class="header">
+
+        <header class="header-content">
+
+            <a href="#footer" class="logo" >
+                <img src="photos/me.jpg" alt="logoImage" class="logo-icon" />
+                <span class="logo-text">K Irshad</span>
+                <!-- <img src="photos/mic1.jpg" alt="mic" class="mic"> -->
+
+                <!-- <button class="contact-button">Contact Me</button> -->
+
+            </a>
+            
+
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact"><button class="contact-button">Contact Me</button></a>
+            </nav>
+
+
+
+            <!-- <button type="button" class="menu-button">
+                <img src="./photos/Hamburger.svg" alt="menuButton" class="menu-icon" />
+            </button> -->
+
+        </header>
+
+    </div>
+    <!-- Nav bar end -->
+    <main>
+
+        <!-- hero section start -->
+
+        <div class="content">
+            <section class="main-section" id="home">
+
+                <div class="content-left">
+                    <p class="section-label">Hello Everyone!</p>
+                    <h1 class="section-title">I am K Irshad</h1>
+                    <p class="section-description">
+                        A Tech enthusiast currently pursuing my B.Tech in Cybersecurity.
+                        I enjoy building secure and creative web applications, and I love experimenting with AI tools to
+                        solve real-world problems.
+                        I'm always curious to learn new things and improve my skills to build something meaningful.
+                    </p>
+                    <div class="button-group">
+                        <a href="#download-cv" class="cv-button">Download CV</a>
+
+                    </div>
+                </div>
+
+                <div class="content-right">
+
+                    <div class="image-container">
+                        <img src="photos/me.jpg" alt="sectionImage" class="section-image" />
+                    </div>
+
+                </div>
+            </section>
+        </div>
+        <!-- hero-section end -->
+
+        <!-- about section start -->
+
+        <section class="about-section" id="about">
+            <div class="about-left">
+                <div class="about-container">
+                    <h2 class="about-title">About Me</h2>
+                    <p class="about-description ">
+                        I'm Irshad, currently pursuing my B.Tech in Cybersecurity at Gates Institute of Technology,
+                        Gooty.
+                        I have a strong interest in web development, cybersecurity, and building secure digital
+                        applications.
+                        My technical skills include HTML, CSS, JavaScript, and I’m also exploring full stack development
+                        and
+                        AI tools.
+                        I've completed certifications in Python and participated in hands-on internships like the one
+                        with
+                        SmartBridge.
+                        I enjoy working on real-time projects that solve practical problems with creative solutions.
+                        I'm always curious to learn, collaborate, and grow as a developer and security enthusiast.
+                    </p>
+                </div>
+            </div>
+            <div class="about-right">
+
+                <div class="about-image-container">
+                    <img src="photos/portfolio-pic2.jpg" alt="sectionImage" class="section-image" />
+                </div>
+
+            </div>
+        </section>
+        <!-- about section end -->
+
+        <!-- skills section start -->
+        <section class="skill-section" id="skills">
+            <h2 class="skill-title">Skills</h2>
+            <div class="skill-cards">
+                <div class="card">
+                    <img src="photos/portfolio-python.png" class="card-image" alt="">
+                    <p>Python</p>
+
+
+                </div>
+                <div class="card">
+                    <img src="photos/portfolio-html2.png" class="card-image" alt="">
+                    <p>HTML</p>
+                </div>
+
+                <div class="card">
+                    <img src="photos/portfolio-css.png" class="card-image" alt="">
+                    <p>CSS</p>
+                </div>
+
+                <div class="card">
+                    <img src="photos/portfolio-JS.png" class="card-image" alt="">
+                    <p>JavaScript</p>
+                </div>
+
+                <div class="card">
+                    <img src="photos/portfolio-react3.png" class="card-image" alt="">
+                    <p>React</p>
+                </div>
+
+                <div class="card">
+                    <img src="photos/portfolio-SQL.png" class="card-image" alt="">
+                    <p>SQL</p>
+                </div>
+            </div>
+
+        </section>
+        <!-- skill section end -->
+
+        <!-- projects section start -->
+
+        <section class="projects-section" id="projects">
+            <h2 class="project-title">
+                Projects
+            </h2>
+            <div class="project-cards-container">
+                <div class="project-card">
+                    <img src="photos/portfolio-househunt.png" alt="project" class="project-img">
+                    <h3 class="project-card-title">HouseHunt</h3>
+                    <p class="project-description">
+                        The House Hunt project is a real estate web application that allows users to search, filter, and
+                        explore properties for rent or sale based on location, price, and amenities.
+                    </p>
+                    <div class="button-container">
+                        <button class="button" id="p1code">Code</button>
+                        <button class="button" id="p1try-it">Try it</button>
+
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="photos/portfolio-encryptIt1.png" alt="project" class="project-img">
+                    <h3 class="project-card-title">EncryptIt</h3>
+                    <p class="project-description">
+                        A simple encryption application secures user data by converting readable text into an unreadable
+                        format using basic cryptographic algorithms. It ensures privacy and protects sensitive
+                        information
+                        from unauthorized access.
+                    </p>
+                    <div class="button-container">
+                        <button class="button" id="p2code">Code</button>
+                        <button class="button" id="p2try-it">Try it</button>
+
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="photos/portfolio-myportfolio.png" alt="project" class="project-img">
+                    <h3 class="project-card-title"> My Portfolio</h3>
+                    <p class="project-description">
+                        A personal portfolio website using HTML, CSS, and JavaScript to showcase my skills,
+                        education, and projects. The site includes smooth animations, responsive design, and clear
+                        navigation to highlight my work professionally.
+                    </p>
+                    <div class="button-container">
+                        <button class="button" id="p3code">Code</button>
+                        <button class="button" id="p3try-it">Try it</button>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- project section end -->
+
+        <!-- certifications section start -->
+        <section class="certificate-section" id="certifications">
+            <h2 class="certificate-title">Certifications</h2>
+            <div class="certification-card">
+                <img src="photos/portfolio-certificate.png" alt="certificate img" class="certificate-img">
+                <div class="certificate-description-section">
+                    <h4 class="certificate-description-title">Python</h4>
+                    <p class="certificate-description">I had completed a Python programming certification from Bitlabs,
+                        where I learned to build real-world applications and strengthen my coding logic. This course
+                        helped
+                        me gain hands-on experience in writing clean and efficient Python code.</p>
+                </div>
+                <button class="view-btn" id="python-certificate">View certificate</button>
+            </div>
+
+            <div class="certification-card">
+                <img src="photos/portfolio-certificate.png" alt="certificate img" class="certificate-img">
+                <div class="certificate-description-section">
+                    <h4 class="certificate-description-title">Artificial Intelligence</h4>
+                    <p class="certificate-description">I completed an AI internship at SkillDezire, where I worked on
+                        real-time projects and learned how AI is applied in solving practical problems. It enhanced my
+                        understanding of machine learning models, data handling, and AI tools.</p>
+                </div>
+                <button class="view-btn" id="ai-certificate">View certificate</button>
+            </div>
+
+            <div class="certification-card">
+                <img src="photos/portfolio-certificate.png" alt="certificate img" class="certificate-img">
+                <div class="certificate-description-section">
+                    <h4 class="certificate-description-title">TCS ION Career Edge Program</h4>
+                    <p class="certificate-description">completed the TCS iON Career Edge – Young Professional program, a
+                        15‑day self‑paced online course that equipped me with essential employability skills—from
+                        professional communication and resume building to foundational knowledge in IT, accounting, and
+                        artificial intelligence .</p>
+                </div>
+                <button class="view-btn" id="tcs-certificate">View certificate</button>
+            </div>
+
+            <div class="certification-card">
+                <img src="photos/portfolio-certificate.png" alt="certificate img" class="certificate-img">
+                <div class="certificate-description-section">
+                    <h4 class="certificate-description-title">Introduction to Generative AI</h4>
+                    <p class="certificate-description">I completed the “Introduction to Generative AI” course by Google
+                        Cloud on Coursera, where I learned the fundamentals of large language models and how they
+                        generate
+                        text, images, and more. It gave me hands-on insights into real-world AI tools and their impact
+                        on
+                        modern technology.</p>
+                </div>
+                <button class="view-btn" id="genai-certificate">View certificate</button>
+            </div>
+        </section>
+        <!-- certificate section end -->
+
+        <!-- contact-section start -->
+
+        <div class="contact-section" id="contact">
+            <h2 class="contact-title">Contact Me</h2>
+
+            <div class="contact-box">
+                <h4 class="form-title">Send a Message</h4>
+                <form class="contact-form" action="#" method="post">
+                    <label for="name"> Enter Your Name</label>
+                    <input type="text" placeholder="Enter your full name" required id="name" />
+                    <label for="email"> Enter Your Email</label>
+                    <input type="email" placeholder="E-mail address" required id="email" />
+                    <label for="message"> Write your message</label>
+                    <textarea rows="5" placeholder="Message" required id="message"></textarea>
+                    <p class="privacy-text">
+                        Click submit to send me an email
+                    </p>
+                    <button type="button" class="form-submit-btn" id="form-submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <!-- contact section end -->
+        <!-- footer section -->
+        <footer class="footer-section" id="footer">
+            <h4 class="footer-heading">Connect with me on :</h4>
+
+            <div class="social">
+                <a class="social-link" href="#">
+                    <img src="photos/instalogo.jpg" class="social-icon" id="insta" />
+                </a>
+                <a class="social-link" href="#">
+                    <img src="photos/portfolio-linkedin.png" class="social-icon" id="linkedin" />
+                </a>
+                <a class="social-link" href="#">
+                    <img src="photos/gitlogo.jpeg" class="social-icon" id="github"/>
+                </a>
+
+            </div>
+            <p class="copyright">©Copyright. All rights reserved</p>
+
+
+        </footer>
+        <!-- footer section end -->
+    </main>
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
